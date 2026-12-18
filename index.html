@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Emoji Finder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-content">
+      <h1 class="hero-title">Emoji Finder</h1>
+      <p class="hero-subtitle">Find emoji by keywords</p>
+    </div>
+  </header>
+
+  <main class="main">
+    <div class="search-wrap">
+      <input
+        type="search"
+        id="search-input"
+        class="search-input"
+        placeholder="Search emoji..."
+        autocomplete="off"
+        aria-label="Search emoji by title or keywords"
+      />
+    </div>
+
+    <div class="meta-bar">
+      <span id="results-count" class="results-count"></span>
+    </div>
+
+    <section class="emoji-grid" id="emoji-grid" aria-live="polite"></section>
+
+    <div class="load-more-wrap" id="load-more-wrap" hidden>
+      <button type="button" class="load-more-btn" id="load-more-btn">Show more</button>
+    </div>
+
+    <p class="empty-state" id="empty-state" hidden>No emoji found matching your query.</p>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="emojis-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
